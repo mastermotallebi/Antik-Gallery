@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FDF8FA"/>
+  <ellipse cx="200" cy="332" rx="120" ry="16" fill="#F2E2EA"/>
+  <!-- Floral Compact Mirror -->
+  <circle cx="164" cy="236" r="76" fill="#FBD5E5" stroke="#D99B82" stroke-width="6"/>
+  <circle cx="164" cy="236" r="62" fill="#FFFFFF"/>
+  <!-- Minimal Flower Motif on Mirror Lid -->
+  <circle cx="164" cy="236" r="11" fill="#F3B86C"/>
+  <circle cx="164" cy="212" r="14" fill="#F49AC1" opacity="0.85"/>
+  <circle cx="164" cy="260" r="14" fill="#F49AC1" opacity="0.85"/>
+  <circle cx="140" cy="236" r="14" fill="#F9B8D4" opacity="0.85"/>
+  <circle cx="188" cy="236" r="14" fill="#F9B8D4" opacity="0.85"/>
+  <!-- Mini Floral Perfume Atomizer -->
+  <rect x="242" y="176" width="74" height="134" rx="16" fill="#FFEAF2" stroke="#E2AFC5" stroke-width="3"/>
+  <rect x="252" y="206" width="54" height="86" rx="10" fill="#F7C2D9" opacity="0.7"/>
+  <rect x="256" y="220" width="46" height="42" rx="6" fill="#FFFFFF"/>
+  <line x1="266" y1="238" x2="292" y2="238" stroke="#C92A72" stroke-width="3" stroke-linecap="round"/>
+  <line x1="270" y1="248" x2="288" y2="248" stroke="#D982AA" stroke-width="2" stroke-linecap="round"/>
+  <rect x="260" y="128" width="38" height="48" rx="8" fill="#E3A58E" stroke="#BA725B" stroke-width="2.5"/>
+  <!-- Satin Bow on Perfume Neck -->
+  <path d="M279 176C265 166 254 170 256 180C258 188 271 184 279 178C287 184 300 188 302 180C304 170 293 166 279 176Z" fill="#F49AC1"/>
+</svg>

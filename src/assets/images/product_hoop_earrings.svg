@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FDF8FA"/>
+  <ellipse cx="200" cy="316" rx="115" ry="18" fill="#F2E2EA"/>
+  <!-- Left Earring -->
+  <circle cx="148" cy="122" r="18" fill="#E3A58E" stroke="#BA725B" stroke-width="2.5"/>
+  <circle cx="148" cy="122" r="9" fill="#FFF8F5"/>
+  <path d="M148 140V162" stroke="#C97B63" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="148" cy="212" rx="34" ry="48" stroke="#D99B82" stroke-width="7"/>
+  <circle cx="148" cy="252" r="16" fill="#FFFDFC" stroke="#E5D5CE" stroke-width="2.5"/>
+  <circle cx="143" cy="247" r="4.5" fill="#FFFFFF"/>
+  <!-- Right Earring -->
+  <circle cx="252" cy="122" r="18" fill="#E3A58E" stroke="#BA725B" stroke-width="2.5"/>
+  <circle cx="252" cy="122" r="9" fill="#FFF8F5"/>
+  <path d="M252 140V162" stroke="#C97B63" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="252" cy="212" rx="34" ry="48" stroke="#D99B82" stroke-width="7"/>
+  <circle cx="252" cy="252" r="16" fill="#FFFDFC" stroke="#E5D5CE" stroke-width="2.5"/>
+  <circle cx="247" cy="247" r="4.5" fill="#FFFFFF"/>
+</svg>

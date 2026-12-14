@@ -1,0 +1,8 @@
+{
+  "name": "گالری آنتیک",
+  "description": "پیش‌نمایش فروشگاه اینترنتی گالری آنتیک—فروش آنلاین انواع اکسسوری، زیورآلات، بدلیجات",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

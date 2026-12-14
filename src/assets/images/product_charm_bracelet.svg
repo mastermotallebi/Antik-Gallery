@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FDF8FA"/>
+  <circle cx="200" cy="200" r="140" fill="#F9EEF3"/>
+  <circle cx="200" cy="192" r="98" stroke="#D99B82" stroke-width="5" stroke-dasharray="10 6"/>
+  <circle cx="200" cy="192" r="90" stroke="#C97B63" stroke-width="2.5"/>
+  <!-- Top Clasp -->
+  <rect x="190" y="84" width="20" height="14" rx="7" fill="#E3A890" stroke="#B66B55" stroke-width="2"/>
+  <!-- Pearls along bracelet -->
+  <circle cx="122" cy="142" r="10" fill="#FFFDFC" stroke="#E5D5CE" stroke-width="2"/>
+  <circle cx="119" cy="139" r="3" fill="#FFFFFF"/>
+  <circle cx="278" cy="142" r="10" fill="#FFFDFC" stroke="#E5D5CE" stroke-width="2"/>
+  <circle cx="275" cy="139" r="3" fill="#FFFFFF"/>
+  <circle cx="115" cy="235" r="11" fill="#FFFDFC" stroke="#E5D5CE" stroke-width="2"/>
+  <circle cx="285" cy="235" r="11" fill="#FFFDFC" stroke="#E5D5CE" stroke-width="2"/>
+  <!-- Center Dangling Heart Charm -->
+  <circle cx="200" cy="288" r="6" fill="#D99B82"/>
+  <path d="M200 294V306" stroke="#C97B63" stroke-width="3" stroke-linecap="round"/>
+  <path d="M200 344C200 344 170 326 170 307C170 296 179 289 188 289C194 289 198 293 200 297C202 293 206 289 212 289C221 289 230 296 230 307C230 326 200 344 200 344Z" fill="#E488A6" stroke="#B85B7B" stroke-width="2.5"/>
+  <path d="M182 303C182 299 185 296 189 296" stroke="#FFEBF2" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Small Side Pearl Charm -->
+  <circle cx="148" cy="276" r="13" fill="#FFFDFC" stroke="#E5D5CE" stroke-width="2"/>
+  <circle cx="144" cy="272" r="4" fill="#FFFFFF"/>
+  <circle cx="252" cy="276" r="13" fill="#FFFDFC" stroke="#E5D5CE" stroke-width="2"/>
+  <circle cx="248" cy="272" r="4" fill="#FFFFFF"/>
+</svg>

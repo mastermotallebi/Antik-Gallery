@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FDF8FA"/>
+  <ellipse cx="200" cy="322" rx="115" ry="18" fill="#F2E2EA"/>
+  <!-- Open Blush Compact Case (Base) -->
+  <circle cx="200" cy="248" r="78" fill="#F4BACF" stroke="#D99B82" stroke-width="5"/>
+  <circle cx="200" cy="248" r="60" fill="#F28AA8"/>
+  <circle cx="200" cy="248" r="48" fill="#F69CB5" opacity="0.8"/>
+  <path d="M174 226C184 218 198 214 212 216" stroke="#FFC4D5" stroke-width="4" stroke-linecap="round"/>
+  <!-- Open Mirror Lid -->
+  <circle cx="200" cy="126" r="64" fill="#F9DAE7" stroke="#D99B82" stroke-width="5"/>
+  <circle cx="200" cy="126" r="52" fill="#FFFDFD" stroke="#EAD4DF" stroke-width="2"/>
+  <path d="M175 112L218 148M188 104L224 134" stroke="#F8E7EF" stroke-width="5" stroke-linecap="round"/>
+  <!-- Hinge -->
+  <rect x="184" y="176" width="32" height="12" rx="6" fill="#D99B82"/>
+</svg>

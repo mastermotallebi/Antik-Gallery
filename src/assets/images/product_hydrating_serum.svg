@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FDF8FA"/>
+  <ellipse cx="200" cy="330" rx="110" ry="16" fill="#F2E2EA"/>
+  <!-- Serum Glass Bottle -->
+  <rect x="122" y="160" width="96" height="156" rx="22" fill="#FCE7F0" stroke="#E7B8CD" stroke-width="3"/>
+  <rect x="132" y="198" width="76" height="104" rx="14" fill="#F8C5DC" opacity="0.65"/>
+  <rect x="138" y="212" width="64" height="58" rx="8" fill="#FFFFFF"/>
+  <line x1="150" y1="232" x2="190" y2="232" stroke="#C92A72" stroke-width="3" stroke-linecap="round"/>
+  <line x1="156" y1="246" x2="184" y2="246" stroke="#D982AA" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Dropper Neck & Cap -->
+  <rect x="148" y="124" width="44" height="36" rx="6" fill="#E7B39C" stroke="#C2846B" stroke-width="2.5"/>
+  <path d="M156 124V92C156 84 162 78 170 78C178 78 184 84 184 92V124" fill="#FFF5F8" stroke="#E0B6C8" stroke-width="2.5"/>
+  <!-- Rose Quartz Facial Roller -->
+  <rect x="256" y="170" width="16" height="134" rx="8" fill="#F7C7DA" stroke="#DA98B4" stroke-width="2.5"/>
+  <rect x="240" y="142" width="48" height="26" rx="13" fill="#F5B4CE" stroke="#D484A5" stroke-width="2.5"/>
+  <rect x="248" y="294" width="32" height="20" rx="10" fill="#F5B4CE" stroke="#D484A5" stroke-width="2.5"/>
+  <path d="M264 168V176M264 288V296" stroke="#D99B82" stroke-width="4" stroke-linecap="round"/>
+</svg>
